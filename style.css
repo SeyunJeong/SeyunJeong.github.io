@@ -43,3 +43,4 @@ p { margin: 0 0 12px; }
 .rules li { margin-bottom: 6px; }
 .contact p { font-size: 1.1rem; }
 footer { max-width: 760px; margin: 0 auto; padding: 24px 20px 40px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+.lang a, .contact a { display: inline-block; padding: 8px 0; }
